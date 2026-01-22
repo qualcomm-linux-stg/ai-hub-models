@@ -104,6 +104,6 @@ types-tabulate==0.9.0.20240106
 typing-extensions>=4.12.2
 ultralytics~=8.3.0
 webdataset==0.2.86
-wheel==0.45.1
+wheel==0.46.2
 xtcocotools==1.14.3
 yacs==0.1.8
