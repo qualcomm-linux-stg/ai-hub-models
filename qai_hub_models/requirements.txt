@@ -5,7 +5,7 @@ gitpython==3.1.42
 huggingface_hub>=0.34.0,<1.0 # 0.34 contains a fix for long windows paths
 ipython==8.12.3
 numpy<2
-onnx>=1.17,<1.19 # aimet-onnx==2.14.0 requires onnx>=1.17
+onnx>=1.17,<1.22 # aimet-onnx==2.14.0 requires onnx>=1.17
 onnxruntime>=1.19,<1.23 # 1.19 is allowed for compatibility with AIMET-ONNX
 opencv-python>4,<5
 pandas>2,<2.3
