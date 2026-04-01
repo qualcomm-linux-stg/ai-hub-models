@@ -46,7 +46,7 @@ numpy<2
 numpydoc==1.9.0
 nuscenes-devkit==1.2.0
 object-detection-metrics==0.4.post1
-onnx>=1.17,<1.19
+onnx>=1.17,<1.22
 onnxruntime>=1.19,<1.23
 onnxsim<=0.4.36;python_version<'3.12'
 onnxsim-prebuilt==0.4.36.post1;python_version>='3.12'
