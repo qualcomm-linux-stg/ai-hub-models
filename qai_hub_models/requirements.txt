@@ -1,6 +1,6 @@
 Pillow>10,<12
 numpydoc==1.9.0
-gdown==4.7.1
+gdown==5.2.2
 gitpython==3.1.42
 huggingface_hub>=0.34.0,<1.0 # 0.34 contains a fix for long windows paths
 ipython==8.12.3
